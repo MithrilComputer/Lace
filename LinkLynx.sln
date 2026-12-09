@@ -3,36 +3,36 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.9.12120.119
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Build", "LinkLynx.Build\LinkLynx.Build.csproj", "{393F3CCC-AA4D-48B8-8C5A-9D00C009BF3A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Build", "Lace.Build\Lace.Build.csproj", "{393F3CCC-AA4D-48B8-8C5A-9D00C009BF3A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Engine", "LinkLynx.Engine\LinkLynx.Engine.csproj", "{6A9CDF46-A45B-4214-AABF-A9F813119D92}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Engine", "Lace.Engine\Lace.Engine.csproj", "{6A9CDF46-A45B-4214-AABF-A9F813119D92}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Core", "LinkLynx.Core\LinkLynx.Core.csproj", "{CBA2CADA-ECA2-42CB-A16F-0B0AED9E8E68}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Core", "Lace.Core\Lace.Core.csproj", "{CBA2CADA-ECA2-42CB-A16F-0B0AED9E8E68}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Serialization", "LinkLynx.Serialization\LinkLynx.Serialization.csproj", "{17F6C187-4900-4E91-AE4D-786C3CFD6F16}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Serialization", "Lace.Serialization\Lace.Serialization.csproj", "{17F6C187-4900-4E91-AE4D-786C3CFD6F16}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Platform", "LinkLynx.Platform\LinkLynx.Platform.csproj", "{5EE6B30E-5F1F-4DE3-9315-57251BDCE365}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Platform", "Lace.Platform\Lace.Platform.csproj", "{5EE6B30E-5F1F-4DE3-9315-57251BDCE365}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Runtime.Processor", "LinkLynx.Runtime.Processor\LinkLynx.Runtime.Processor.csproj", "{343E354F-893E-42FB-9853-846C5DE03560}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Runtime.Processor", "Lace.Runtime.Processor\Lace.Runtime.Processor.csproj", "{343E354F-893E-42FB-9853-846C5DE03560}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Nodes", "LinkLynx.Nodes\LinkLynx.Nodes.csproj", "{47069D8B-BCBD-4DA2-A6A2-362A19E0430B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Nodes", "Lace.Nodes\Lace.Nodes.csproj", "{47069D8B-BCBD-4DA2-A6A2-362A19E0430B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Nodes.Default", "LinkLynx.Nodes.Default\LinkLynx.Nodes.Default.csproj", "{910D7645-0D91-450B-A529-B7F5F5E06EFC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Nodes.Default", "Lace.Nodes.Default\Lace.Nodes.Default.csproj", "{910D7645-0D91-450B-A529-B7F5F5E06EFC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Nodes.Crestron", "LinkLynx.Nodes.Crestron\LinkLynx.Nodes.Crestron.csproj", "{1848930A-484E-4C31-A79B-9361A61F95C9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Nodes.Crestron", "Lace.Nodes.Crestron\Lace.Nodes.Crestron.csproj", "{1848930A-484E-4C31-A79B-9361A61F95C9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Platform.Desktop", "LinkLynx.Platform.Desktop\LinkLynx.Platform.Desktop.csproj", "{5101F5AD-2AC8-4B39-AFB1-988B1DC30860}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Platform.Desktop", "Lace.Platform.Desktop\Lace.Platform.Desktop.csproj", "{5101F5AD-2AC8-4B39-AFB1-988B1DC30860}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Platform.Crestron", "LinkLynx.Platform.Crestron\LinkLynx.Platform.Crestron.csproj", "{E59E842A-E558-4087-AC06-9E3CFFCB8614}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Platform.Crestron", "Lace.Platform.Crestron\Lace.Platform.Crestron.csproj", "{E59E842A-E558-4087-AC06-9E3CFFCB8614}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
 	ProjectSection(SolutionItems) = preProject
 		Directory.Build.props = Directory.Build.props
 	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Desktop", "LinkLynx.Desktop\LinkLynx.Desktop.csproj", "{FDB4C20A-45FD-4F0B-9B6B-23370FAB0683}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Desktop", "Lace.Desktop\Lace.Desktop.csproj", "{FDB4C20A-45FD-4F0B-9B6B-23370FAB0683}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkLynx.Serialization.Binary", "LinkLynx.Serialization.Binary\LinkLynx.Serialization.Binary.csproj", "{27A85C9C-CF63-431D-B18D-42CFF40AC840}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lace.Serialization.Binary", "Lace.Serialization.Binary\Lace.Serialization.Binary.csproj", "{27A85C9C-CF63-431D-B18D-42CFF40AC840}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
