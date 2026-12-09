@@ -8,8 +8,8 @@
 
         public Port(string id, PortDirection direction)
         {
-            id = Id;
-            direction = Direction;
+            Id = id;
+            Direction = direction;
         }
     }
 }

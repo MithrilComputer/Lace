@@ -3,13 +3,19 @@ using LinkLynx.Nodes.Model.Connections;
 
 namespace LinkLynx.Nodes.Collections
 {
-    internal class Graph
+    public class Graph
     {
-        public List<Node> Nodes { get; } = new List<Node>();
-        public List<Edge> Edges { get; } = new List<Edge>();
+        private readonly List<Node> nodes;
+        private readonly  List<Edge> edges;
 
-        Dictionary<(int NodeId, string PortId), List<Edge>> outgoingEdges = new Dictionary<(int NodeId, string PortId), List<Edge>>();
+        private readonly Dictionary<(int NodeId, string PortId), List<Edge>> outgoingEdges;
 
+        public Graph()
+        {
+            nodes = new();
+            edges = new();
+            outgoingEdges = new();
+        }
 
 
     }
